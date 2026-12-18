@@ -1,16 +1,20 @@
-## Hi there 👋
+# Greetings, I'm Modsal318 ☕
 
-<!--
-**Modsal318/Modsal318** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack engineer · Elixir
 
-Here are some ideas to get you started:
+> Hey folks! Breaking things in a test environment. Mostly TypeScript & React. Loves gardening. Speaks Ukrainian, Slovak & a bit of Estonian. 🐛
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech I use
+
+- JavaScript & Node.js, Python & FastAPI, SQL & PostgreSQL, Python & pandas, JavaScript
+
+### Fun fact
+
+- ⚡ My side projects have side projects.
+
+### About me
+
+- 📍 Based in Timisoara Romania
+- 🔭 Currently building a local-first app
+- 💬 Ask me about open source
+- ⚡ Big on robotics
